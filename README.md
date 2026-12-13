@@ -362,6 +362,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Vivek8840/DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Vivek8840/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Vivek8840/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Vivek8840/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -374,6 +375,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/Vivek8840/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0948-bag-of-tokens](https://github.com/Vivek8840/DSA/tree/master/0948-bag-of-tokens) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Vivek8840/DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/Vivek8840/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
