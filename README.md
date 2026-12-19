@@ -354,6 +354,7 @@
 | [0020-valid-parentheses](https://github.com/Vivek8840/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Vivek8840/DSA/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/Vivek8840/DSA/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/Vivek8840/DSA/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/Vivek8840/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0402-remove-k-digits](https://github.com/Vivek8840/DSA/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vivek8840/DSA/tree/master/0424-longest-repeating-character-replacement) |
