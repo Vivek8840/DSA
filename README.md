@@ -351,6 +351,7 @@
 | [0020-valid-parentheses](https://github.com/Vivek8840/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Vivek8840/DSA/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/Vivek8840/DSA/tree/master/0049-group-anagrams) |
+| [0151-reverse-words-in-a-string](https://github.com/Vivek8840/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0402-remove-k-digits](https://github.com/Vivek8840/DSA/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vivek8840/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/Vivek8840/DSA/tree/master/0443-string-compression) |
@@ -372,6 +373,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Vivek8840/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/Vivek8840/DSA/tree/master/0031-next-permutation) |
 | [0141-linked-list-cycle](https://github.com/Vivek8840/DSA/tree/master/0141-linked-list-cycle) |
+| [0151-reverse-words-in-a-string](https://github.com/Vivek8840/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/Vivek8840/DSA/tree/master/0189-rotate-array) |
 | [0443-string-compression](https://github.com/Vivek8840/DSA/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Vivek8840/DSA/tree/master/0567-permutation-in-string) |
