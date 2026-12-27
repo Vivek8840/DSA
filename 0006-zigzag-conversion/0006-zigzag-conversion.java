@@ -1,27 +1,41 @@
 class Solution {
-    public String convert(String s, int row) {
+    public String convert(String s, int numRows) {
         int n=s.length();
-        if(row==1 || row>=n)
+        if(numRows==1 || numRows>n)
         return s;
-        StringBuilder sb[]=new StringBuilder[row];
-        for(int i=0;i<row;i++){
-            sb[i]=new StringBuilder();
+        StringBuilder row[]=new StringBuilder[numRows];
+       
+        int i=0,j=0;
+        boolean turn =true;
+        for(int m=0;m<numRows;m++){
+            row[m]=new StringBuilder();
         }
-        int r=0,d=1;
-        for(char c:s.toCharArray()){
-            sb[r].append(c);
-            if(r==0)
-            d=1;
-            else if(r==row-1)
-            d=-1;
-             r+=d;
+        while(j<n){
+            char c=s.charAt(j);
+            row[i].append(c);
+               if(turn){
+                if(i==numRows-1){
+                turn=false;
+                i--;}
+                else
+                i++;
+               }
+               else{
+                if(i==0){
+                    turn=true;
+                    i++;
+                }
+                else
+                i--;
+               }
+
+            j++;
         }
-        StringBuilder sbnext=new StringBuilder();
-        for(var k:sb){
-            sbnext.append(k);
+        StringBuilder sb=new StringBuilder();
+        for(StringBuilder nm:row){
+            sb.append(nm);
         }
-        String ress=sbnext.toString();
-        return ress;
-        
+        return sb.toString();
+
     }
 }
