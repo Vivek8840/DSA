@@ -192,6 +192,7 @@
 | [0064-minimum-path-sum](https://github.com/Vivek8840/DSA/tree/master/0064-minimum-path-sum) |
 | [0213-house-robber-ii](https://github.com/Vivek8840/DSA/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Vivek8840/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0392-is-subsequence](https://github.com/Vivek8840/DSA/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Vivek8840/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Vivek8840/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Vivek8840/DSA/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
@@ -366,6 +367,7 @@
 | [0049-group-anagrams](https://github.com/Vivek8840/DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Vivek8840/DSA/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/Vivek8840/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0392-is-subsequence](https://github.com/Vivek8840/DSA/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/Vivek8840/DSA/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vivek8840/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/Vivek8840/DSA/tree/master/0443-string-compression) |
@@ -392,6 +394,7 @@
 | [0141-linked-list-cycle](https://github.com/Vivek8840/DSA/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/Vivek8840/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/Vivek8840/DSA/tree/master/0189-rotate-array) |
+| [0392-is-subsequence](https://github.com/Vivek8840/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Vivek8840/DSA/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Vivek8840/DSA/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/Vivek8840/DSA/tree/master/0567-permutation-in-string) |
