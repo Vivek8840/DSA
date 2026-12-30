@@ -68,6 +68,7 @@
 | [3876-construct-uniform-parity-array-ii](https://github.com/Vivek8840/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Vivek8840/DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Vivek8840/DSA/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vivek8840/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -353,6 +354,7 @@
 | [2256-minimum-average-difference](https://github.com/Vivek8840/DSA/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Vivek8840/DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Vivek8840/DSA/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vivek8840/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Zero-Sum Game
 |  |
 | ------- |
