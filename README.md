@@ -24,6 +24,7 @@
 | [0238-product-of-array-except-self](https://github.com/Vivek8840/DSA/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Vivek8840/DSA/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/Vivek8840/DSA/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Vivek8840/DSA/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Vivek8840/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/Vivek8840/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0334-increasing-triplet-subsequence](https://github.com/Vivek8840/DSA/tree/master/0334-increasing-triplet-subsequence) |
@@ -402,6 +403,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/Vivek8840/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Vivek8840/DSA/tree/master/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/Vivek8840/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Vivek8840/DSA/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Vivek8840/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Vivek8840/DSA/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Vivek8840/DSA/tree/master/0541-reverse-string-ii) |
