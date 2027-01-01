@@ -166,6 +166,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Vivek8840/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Vivek8840/DSA/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Vivek8840/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Vivek8840/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vivek8840/DSA/tree/master/1004-max-consecutive-ones-iii) |
@@ -520,4 +521,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Vivek8840/DSA/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Vivek8840/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
